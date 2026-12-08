@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:04:55.966Z",
+  "generatedAt": "2026-12-08T04:57:38.585Z",
   "week": {
     "days": [
       "TER",
@@ -11,13 +11,13 @@
       "SEG"
     ],
     "dates": [
-      "01/12",
-      "02/12",
-      "03/12",
-      "04/12",
-      "05/12",
-      "06/12",
-      "07/12"
+      "08/12",
+      "09/12",
+      "10/12",
+      "11/12",
+      "12/12",
+      "13/12",
+      "14/12"
     ]
   },
   "clients": [
@@ -125,7 +125,7 @@
       "name": "Kyrefh Jeans",
       "owner": "Luana Vieira",
       "progress": 18,
-      "idleDays": 41,
+      "idleDays": 42,
       "week": [
         "idle",
         "idle",
@@ -185,7 +185,7 @@
       "name": "Naromo",
       "owner": "Ciane DuaCriativa",
       "progress": 21,
-      "idleDays": 46,
+      "idleDays": 47,
       "week": [
         "idle",
         "idle",
