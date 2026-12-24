@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:38:11.072Z",
+  "generatedAt": "2026-12-24T20:50:39.389Z",
   "week": {
     "days": [
       "TER",
@@ -185,7 +185,7 @@
       "name": "Naromo",
       "owner": "Ciane DuaCriativa",
       "progress": 21,
-      "idleDays": 63,
+      "idleDays": 64,
       "week": [
         "idle",
         "idle",
